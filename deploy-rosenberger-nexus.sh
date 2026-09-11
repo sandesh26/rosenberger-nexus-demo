@@ -2,6 +2,8 @@
 RED='\033[0;31m'
 GREEN='\033[0;32m'
 YELLOW='\033[1;33m'
+CYAN='\033[0;36m'
+BOLD='\033[1m'
 NC='\033[0m' # No Color
 
 # Error handler
@@ -21,9 +23,20 @@ info_msg() {
     echo -e "${YELLOW}ℹ $1${NC}"
 }
 
-echo "=========================================="
-echo "Starting Rosenberger Nexus Deployment"
-echo "=========================================="
+# Branding Banner
+echo -e "${CYAN}${BOLD}"
+echo "================================================================================"
+echo "                  _____ ______ _____ _____ _    _  ____                 "
+echo "                 / ____|  ____|_   _/ ____| |  | |/ __ \\                "
+echo "                | (___ | |__    | || |    | |__| | |  | |               "
+echo "                 \\___ \\|  __|   | || |    |  __  | |  | |               "
+echo "                 ____) | |____ _| || |____| |  | | |__| |               "
+echo "                |_____/|______|_____\\_____|_|  |_|\\____/                "
+echo "                                                                        "
+echo "                          SEICHO TECHNOLOGY                             "
+echo "                     Automated Deployment Suite                         "
+echo "================================================================================"
+echo -e "${NC}"
 
 # Step 1: Unzip rosenberger.zip
 info_msg "Step 1: Extracting rosenberger.zip..."
